@@ -1,1 +1,505 @@
-
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.32626,
+          50.832917
+        ]
+      },
+      "properties": {
+        "id": "TG001",
+        "name": "Уштогайский квадрат",
+        "type": "квадрат",
+        "source_name": "Ushtogay Square",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 287,
+        "size_basis": "сторона",
+        "size_source": "https://aaatec.org/documents/article/la1r.pdf",
+        "class_range_m": null,
+        "verification": "проверить по снимку",
+        "size_note": "",
+        "size_ref": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.150211,
+          50.368319
+        ]
+      },
+      "properties": {
+        "id": "TG002",
+        "name": "Бестамское кольцо (Тургайское)",
+        "type": "кольцо",
+        "source_name": "Ring of Torgai",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 157,
+        "size_basis": "внутренние диаметры 157 и 148 м",
+        "size_source": "https://silkadv.com/ru/node/1897",
+        "class_range_m": null,
+        "verification": "проверить по снимку",
+        "size_note": "",
+        "size_ref": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.361333,
+          50.102744
+        ]
+      },
+      "properties": {
+        "id": "TG003",
+        "name": "Тургайская свастика (триквел)",
+        "type": "триквел",
+        "source_name": "Torgai Triskelion",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 90,
+        "size_basis": "диаметр описанной окружности",
+        "size_source": "https://silkadv.com/ru/node/1897",
+        "class_range_m": null,
+        "verification": "проверить по снимку",
+        "size_note": "",
+        "size_ref": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.291979,
+          50.227727
+        ]
+      },
+      "properties": {
+        "id": "TG004",
+        "name": "Большой Ашутасинский крест",
+        "type": "крест",
+        "source_name": "Ashutasty Cross",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 446,
+        "size_basis": "оси 437 и 446 м",
+        "size_source": "https://silkadv.com/ru/node/1897",
+        "class_range_m": null,
+        "verification": "проверить по снимку",
+        "size_note": "",
+        "size_ref": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          64.631059,
+          50.183009
+        ]
+      },
+      "properties": {
+        "id": "TG005",
+        "name": "Кольцо Суйындык",
+        "type": "кольцо",
+        "source_name": "Suiindyk Ring",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 140,
+        "size_basis": "оси 105 и 140 м",
+        "size_source": "https://aaatec.org/documents/article/la1r.pdf",
+        "class_range_m": null,
+        "verification": "проверить по снимку",
+        "size_note": "",
+        "size_ref": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.998889,
+          50.027778
+        ]
+      },
+      "properties": {
+        "id": "TG006",
+        "name": "Шилийский квадрат",
+        "type": "квадрат",
+        "source_name": "Шилийский квадрат",
+        "coord_source": "https://silkadv.com/ru/node/1897",
+        "locator": "Шилийский квадрат",
+        "size_m": 225,
+        "size_basis": "сторона площадки с валом",
+        "size_source": "https://silkadv.com/ru/node/1897",
+        "class_range_m": null,
+        "verification": "проверить по снимку",
+        "size_note": "",
+        "size_ref": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.998333,
+          50.029722
+        ]
+      },
+      "properties": {
+        "id": "TG007",
+        "name": "Шилийские круги",
+        "type": "группа колец",
+        "source_name": "Шилийские круги",
+        "coord_source": "https://silkadv.com/ru/node/1897",
+        "locator": "Шилийские круги",
+        "size_m": 40,
+        "size_basis": "наружный диаметр одного из пяти кругов",
+        "size_source": "https://silkadv.com/ru/node/1897",
+        "class_range_m": null,
+        "verification": "проверить по снимку",
+        "size_note": "",
+        "size_ref": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.357222,
+          50.101944
+        ]
+      },
+      "properties": {
+        "id": "TG008",
+        "name": "Тургайская гантель",
+        "type": "гантель",
+        "source_name": "Тургайская гантель",
+        "coord_source": "https://silkadv.com/ru/node/1897",
+        "locator": "Тургайская гантель",
+        "size_m": 121,
+        "size_basis": "длина вала",
+        "size_source": "https://silkadv.com/ru/node/1897",
+        "class_range_m": null,
+        "verification": "проверить по снимку",
+        "size_note": "",
+        "size_ref": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.34587,
+          51.143026
+        ]
+      },
+      "properties": {
+        "id": "TG009",
+        "name": "Аксайская линия",
+        "type": "линия",
+        "source_name": "Aksai Line",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 335,
+        "size_basis": "Длина ряда из 15 насыпей по описанию охранной зоны",
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A/compare",
+        "class_range_m": "32–680",
+        "verification": "проверить по снимку",
+        "size_note": "Расхождение координат с [22] около 1 м. У Самойлова габариты 341 × 15 м.",
+        "size_ref": 24
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.706052,
+          49.304805
+        ]
+      },
+      "properties": {
+        "id": "TG010",
+        "name": "Акшыганакский крест",
+        "type": "крест",
+        "source_name": "Akshiganak Cross",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 172,
+        "size_basis": "Габариты 172 × 150 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "75–436",
+        "verification": "проверить по снимку",
+        "size_note": "Расхождение координат с [22] около 40 м.",
+        "size_ref": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.230647,
+          50.340507
+        ]
+      },
+      "properties": {
+        "id": "TG011",
+        "name": "Аршалинская линия",
+        "type": "линия",
+        "source_name": "Arshaly Line",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 163,
+        "size_basis": "Габариты 163 × 8 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "32–680",
+        "verification": "проверить по снимку",
+        "size_note": "Расхождение координат с [22] около 0 м.",
+        "size_ref": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.004954,
+          50.002126
+        ]
+      },
+      "properties": {
+        "id": "TG012",
+        "name": "Линия Каинды",
+        "type": "линия",
+        "source_name": "Kaindy Line",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 145,
+        "size_basis": "Длина ряда из 13 насыпей с запада на восток",
+        "size_source": "https://archaeology.kz/ru/heritages/145-qaiyndy-arheologiyalyq-kesheni",
+        "class_range_m": "32–680",
+        "verification": "проверить по снимку",
+        "size_note": "Линия Кайынды. Сопоставление по названию и району, проверить положение.",
+        "size_ref": 23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.748285,
+          50.168954
+        ]
+      },
+      "properties": {
+        "id": "TG013",
+        "name": "Кара-Тургайский крест",
+        "type": "крест",
+        "source_name": "Kara-Torgai Cross",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 225,
+        "size_basis": "Габариты 225 × 218 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "75–436",
+        "verification": "проверить по снимку",
+        "size_note": "Расхождение координат с [22] около 7 м.",
+        "size_ref": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.796969,
+          50.052324
+        ]
+      },
+      "properties": {
+        "id": "TG014",
+        "name": "Кара-Тургайская линия",
+        "type": "линия",
+        "source_name": "Kara-Torgai Line",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 309,
+        "size_basis": "Габариты 309 × 15 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "32–680",
+        "verification": "проверить по снимку",
+        "size_note": "Расхождение координат с [22] около 1 м.",
+        "size_ref": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.960769,
+          50.464105
+        ]
+      },
+      "properties": {
+        "id": "TG015",
+        "name": "Тастинская линия",
+        "type": "линия",
+        "source_name": "Kyzylkan Line",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 123,
+        "size_basis": "Габариты 123 × 9 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "32–680",
+        "verification": "проверить по снимку",
+        "size_note": "Расхождение координат с [22] около 4 м. В [3] Kyzylkan Line. В [22] Кызылканская линия находится у 50.409947, 65.945381. Уточнить название.",
+        "size_ref": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.462337,
+          50.375582
+        ]
+      },
+      "properties": {
+        "id": "TG016",
+        "name": "Крест Максат",
+        "type": "крест",
+        "source_name": "Makhsat Cross",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 280,
+        "size_basis": "Габариты 280 × 212 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "75–436",
+        "verification": "проверить по снимку",
+        "size_note": "Расхождение координат с [22] около 10 м. В [22] Когайский или Махсатский крест.",
+        "size_ref": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.927347,
+          48.781618
+        ]
+      },
+      "properties": {
+        "id": "TG017",
+        "name": "Южно-Тургайский крест",
+        "type": "крест",
+        "source_name": "South Torgai Cross",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 211,
+        "size_basis": "Габариты 211 × 145 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "75–436",
+        "verification": "проверить по снимку",
+        "size_note": "Расхождение координат с [22] около 3 м.",
+        "size_ref": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.88873,
+          49.049384
+        ]
+      },
+      "properties": {
+        "id": "TG018",
+        "name": "Южно-Тургайское кольцо",
+        "type": "кольцо",
+        "source_name": "South Torgai Ring",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 50,
+        "size_basis": "Габариты 49 × 50 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "30–170",
+        "verification": "проверить по снимку",
+        "size_note": "Расхождение координат с [22] около 2 м.",
+        "size_ref": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.862255,
+          49.512441
+        ]
+      },
+      "properties": {
+        "id": "TG019",
+        "name": "Жарсайский крест",
+        "type": "крест",
+        "source_name": "Zharsai Cross",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 249,
+        "size_basis": "Габариты 249 × 229 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "75–436",
+        "verification": "проверить по снимку",
+        "size_note": "Расхождение координат с [22] около 3 м.",
+        "size_ref": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.88214,
+          49.538127
+        ]
+      },
+      "properties": {
+        "id": "TG020",
+        "name": "Жарсайская линия",
+        "type": "линия",
+        "source_name": "Zharsai Line",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 106,
+        "size_basis": "Габариты 106 × 83 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "32–680",
+        "verification": "проверить по снимку",
+        "size_note": "Расхождение координат с [22] около 2 м. Габариты требуют проверки по снимку.",
+        "size_ref": 22
+      }
+    }
+  ]
+}
