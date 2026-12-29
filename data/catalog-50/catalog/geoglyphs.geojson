@@ -1,0 +1,1815 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.32626,
+          50.832917
+        ]
+      },
+      "properties": {
+        "id": "TG001",
+        "name": "Уштогайский квадрат",
+        "type": "квадрат",
+        "source_name": "Ushtogay Square",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 287,
+        "size_basis": "сторона",
+        "size_source": "https://aaatec.org/documents/article/la1r.pdf",
+        "class_range_m": null,
+        "verification": "Esri World Imagery. Стороны квадрата и обе диагонали образованы рядами насыпей.",
+        "size_note": "",
+        "size_ref": 1,
+        "type_detail": "квадрат",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Стороны квадрата и обе диагонали образованы рядами насыпей.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.32626,
+        "original_lat": 50.832917,
+        "shift_m": 0,
+        "form": "Квадрат с диагоналями",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.150211,
+          50.368319
+        ]
+      },
+      "properties": {
+        "id": "TG002",
+        "name": "Бестамское кольцо (Тургайское)",
+        "type": "кольцо",
+        "source_name": "Ring of Torgai",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 157,
+        "size_basis": "внутренние диаметры 157 и 148 м",
+        "size_source": "https://silkadv.com/ru/node/1897",
+        "class_range_m": null,
+        "verification": "Esri World Imagery. Отдельные насыпи образуют замкнутое кольцо.",
+        "size_note": "",
+        "size_ref": 4,
+        "type_detail": "кольцо",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Отдельные насыпи образуют замкнутое кольцо.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 66.150211,
+        "original_lat": 50.368319,
+        "shift_m": 0,
+        "form": "Кольцо",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.361333,
+          50.102744
+        ]
+      },
+      "properties": {
+        "id": "TG003",
+        "name": "Тургайская свастика (триквел)",
+        "type": "иное",
+        "source_name": "Torgai Triskelion",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 90,
+        "size_basis": "диаметр описанной окружности",
+        "size_source": "https://silkadv.com/ru/node/1897",
+        "class_range_m": null,
+        "verification": "Esri World Imagery. Три изогнутых луча сходятся у дороги.",
+        "size_note": "",
+        "size_ref": 4,
+        "type_detail": "триквел",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Три изогнутых луча сходятся у дороги.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.361333,
+        "original_lat": 50.102744,
+        "shift_m": 0,
+        "form": "Три изогнутых луча",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.291979,
+          50.227727
+        ]
+      },
+      "properties": {
+        "id": "TG004",
+        "name": "Большой Ашутасинский крест",
+        "type": "крест",
+        "source_name": "Ashutasty Cross",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 446,
+        "size_basis": "оси 437 и 446 м",
+        "size_source": "https://silkadv.com/ru/node/1897",
+        "class_range_m": null,
+        "verification": "Esri World Imagery. Два длинных ряда насыпей пересекаются почти под прямым углом.",
+        "size_note": "",
+        "size_ref": 4,
+        "type_detail": "крест",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Два длинных ряда насыпей пересекаются почти под прямым углом.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 66.291979,
+        "original_lat": 50.227727,
+        "shift_m": 0,
+        "form": "Крест",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          64.631059,
+          50.183009
+        ]
+      },
+      "properties": {
+        "id": "TG005",
+        "name": "Кольцо Суйындык",
+        "type": "кольцо",
+        "source_name": "Suiindyk Ring",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 140,
+        "size_basis": "оси 105 и 140 м",
+        "size_source": "https://aaatec.org/documents/article/la1r.pdf",
+        "class_range_m": null,
+        "verification": "Esri World Imagery. На неоднородном фоне не удаётся проследить окружность.",
+        "size_note": "",
+        "size_ref": 1,
+        "type_detail": "кольцо",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": false,
+        "image_review": "неясно",
+        "image_note": "На неоднородном фоне не удаётся проследить окружность.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 64.631059,
+        "original_lat": 50.183009,
+        "shift_m": 0,
+        "form": "Кольцо",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.99921,
+          50.0276
+        ]
+      },
+      "properties": {
+        "id": "TG006",
+        "name": "Шилийский квадрат",
+        "type": "квадрат",
+        "source_name": "Шилийский квадрат",
+        "coord_source": "https://silkadv.com/ru/node/1897",
+        "locator": "Шилийский квадрат",
+        "size_m": 225,
+        "size_basis": "сторона площадки с валом",
+        "size_source": "https://silkadv.com/ru/node/1897",
+        "class_range_m": null,
+        "verification": "Esri World Imagery. Квадратный контур расположен южнее пяти колец.",
+        "size_note": "",
+        "size_ref": 4,
+        "type_detail": "квадрат",
+        "region": "Казахстан, Тургай",
+        "source": "https://silkadv.com/ru/node/1897",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Квадратный контур расположен южнее пяти колец.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.998889,
+        "original_lat": 50.027778,
+        "shift_m": 30,
+        "form": "Квадрат",
+        "position_basis": "Центр квадрата"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.998333,
+          50.029722
+        ]
+      },
+      "properties": {
+        "id": "TG007",
+        "name": "Шилийские круги",
+        "type": "иное",
+        "source_name": "Шилийские круги",
+        "coord_source": "https://silkadv.com/ru/node/1897",
+        "locator": "Шилийские круги",
+        "size_m": 40,
+        "size_basis": "наружный диаметр одного из пяти кругов",
+        "size_source": "https://silkadv.com/ru/node/1897",
+        "class_range_m": null,
+        "verification": "Esri World Imagery. Пять колец стоят в ряд к северу от квадрата TG006.",
+        "size_note": "",
+        "size_ref": 4,
+        "type_detail": "группа колец",
+        "region": "Казахстан, Тургай",
+        "source": "https://silkadv.com/ru/node/1897",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Пять колец стоят в ряд к северу от квадрата TG006.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.998333,
+        "original_lat": 50.029722,
+        "shift_m": 0,
+        "form": "Пять колец в ряд",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.357105,
+          50.102197
+        ]
+      },
+      "properties": {
+        "id": "TG008",
+        "name": "Тургайская гантель",
+        "type": "иное",
+        "source_name": "Тургайская гантель",
+        "coord_source": "https://silkadv.com/ru/node/1897",
+        "locator": "Тургайская гантель",
+        "size_m": 121,
+        "size_basis": "длина вала",
+        "size_source": "https://silkadv.com/ru/node/1897",
+        "class_range_m": null,
+        "verification": "Esri World Imagery. Узкая перемычка соединяет два утолщения к западу от дороги.",
+        "size_note": "",
+        "size_ref": 4,
+        "type_detail": "гантель",
+        "region": "Казахстан, Тургай",
+        "source": "https://silkadv.com/ru/node/1897",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Узкая перемычка соединяет два утолщения к западу от дороги.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.357222,
+        "original_lat": 50.101944,
+        "shift_m": 29,
+        "form": "Гантель",
+        "position_basis": "Середина перемычки"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.34587,
+          51.143026
+        ]
+      },
+      "properties": {
+        "id": "TG009",
+        "name": "Аксайская линия",
+        "type": "линия",
+        "source_name": "Aksai Line",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 335,
+        "size_basis": "Длина ряда из 15 насыпей по описанию охранной зоны",
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A/compare",
+        "class_range_m": "32–680",
+        "verification": "Esri World Imagery. Видна колея, отдельный ряд насыпей выделить трудно.",
+        "size_note": "Расхождение координат с [22] около 1 м. У Самойлова габариты 341 × 15 м.",
+        "size_ref": 24,
+        "type_detail": "линия",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": false,
+        "image_review": "неясно",
+        "image_note": "Видна колея, отдельный ряд насыпей выделить трудно.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.34587,
+        "original_lat": 51.143026,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.706052,
+          49.304805
+        ]
+      },
+      "properties": {
+        "id": "TG010",
+        "name": "Акшыганакский крест",
+        "type": "крест",
+        "source_name": "Akshiganak Cross",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 172,
+        "size_basis": "Габариты 172 × 150 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "75–436",
+        "verification": "Esri World Imagery. Между колеями видны два пересекающихся ряда круглых пятен.",
+        "size_note": "Расхождение координат с [22] около 40 м.",
+        "size_ref": 22,
+        "type_detail": "крест",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Между колеями видны два пересекающихся ряда круглых пятен.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 62.706052,
+        "original_lat": 49.304805,
+        "shift_m": 0,
+        "form": "Крест",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.230647,
+          50.340507
+        ]
+      },
+      "properties": {
+        "id": "TG011",
+        "name": "Аршалинская линия",
+        "type": "линия",
+        "source_name": "Arshaly Line",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 163,
+        "size_basis": "Габариты 163 × 8 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "32–680",
+        "verification": "Esri World Imagery. Короткий прямой ряд проходит через центр участка.",
+        "size_note": "Расхождение координат с [22] около 0 м.",
+        "size_ref": 22,
+        "type_detail": "линия",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Короткий прямой ряд проходит через центр участка.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 66.230647,
+        "original_lat": 50.340507,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.004954,
+          50.002126
+        ]
+      },
+      "properties": {
+        "id": "TG012",
+        "name": "Линия Каинды",
+        "type": "линия",
+        "source_name": "Kaindy Line",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 145,
+        "size_basis": "Длина ряда из 13 насыпей с запада на восток",
+        "size_source": "https://archaeology.kz/ru/heritages/145-qaiyndy-arheologiyalyq-kesheni",
+        "class_range_m": "32–680",
+        "verification": "Esri World Imagery. Полосы на земле мешают выделить отдельный ряд насыпей.",
+        "size_note": "Линия Кайынды. Сопоставление по названию и району, проверить положение.",
+        "size_ref": 23,
+        "type_detail": "линия",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": false,
+        "image_review": "неясно",
+        "image_note": "Полосы на земле мешают выделить отдельный ряд насыпей.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 66.004954,
+        "original_lat": 50.002126,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.748285,
+          50.168954
+        ]
+      },
+      "properties": {
+        "id": "TG013",
+        "name": "Кара-Тургайский крест",
+        "type": "крест",
+        "source_name": "Kara-Torgai Cross",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 225,
+        "size_basis": "Габариты 225 × 218 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "75–436",
+        "verification": "Esri World Imagery. Два ряда насыпей пересекаются на склоне.",
+        "size_note": "Расхождение координат с [22] около 7 м.",
+        "size_ref": 22,
+        "type_detail": "крест",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Два ряда насыпей пересекаются на склоне.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.748285,
+        "original_lat": 50.168954,
+        "shift_m": 0,
+        "form": "Крест",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.796969,
+          50.052324
+        ]
+      },
+      "properties": {
+        "id": "TG014",
+        "name": "Кара-Тургайская линия",
+        "type": "линия",
+        "source_name": "Kara-Torgai Line",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 309,
+        "size_basis": "Габариты 309 × 15 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "32–680",
+        "verification": "Esri World Imagery. Длинный ряд пересекает дорогу и тянется с севера на юг.",
+        "size_note": "Расхождение координат с [22] около 1 м.",
+        "size_ref": 22,
+        "type_detail": "линия",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Длинный ряд пересекает дорогу и тянется с севера на юг.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.796969,
+        "original_lat": 50.052324,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.960769,
+          50.464105
+        ]
+      },
+      "properties": {
+        "id": "TG015",
+        "name": "Тастинская линия",
+        "type": "линия",
+        "source_name": "Kyzylkan Line",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 123,
+        "size_basis": "Габариты 123 × 9 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "32–680",
+        "verification": "Esri World Imagery. У развилки несколько полос. В источниках расходятся названия Тастинская и Кызылканская.",
+        "size_note": "Расхождение координат с [22] около 4 м. В [3] Kyzylkan Line. В [22] Кызылканская линия находится у 50.409947, 65.945381. Уточнить название.",
+        "size_ref": 22,
+        "type_detail": "линия",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": false,
+        "image_review": "неясно",
+        "image_note": "У развилки несколько полос. В источниках расходятся названия Тастинская и Кызылканская.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.960769,
+        "original_lat": 50.464105,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.462337,
+          50.375582
+        ]
+      },
+      "properties": {
+        "id": "TG016",
+        "name": "Крест Максат",
+        "type": "крест",
+        "source_name": "Makhsat Cross",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 280,
+        "size_basis": "Габариты 280 × 212 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "75–436",
+        "verification": "Esri World Imagery. У дороги видны отдельные округлые пятна, оба луча креста не прослеживаются.",
+        "size_note": "Расхождение координат с [22] около 10 м. В [22] Когайский или Махсатский крест.",
+        "size_ref": 22,
+        "type_detail": "крест",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": false,
+        "image_review": "неясно",
+        "image_note": "У дороги видны отдельные округлые пятна, оба луча креста не прослеживаются.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.462337,
+        "original_lat": 50.375582,
+        "shift_m": 0,
+        "form": "Крест",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.927727,
+          48.781474
+        ]
+      },
+      "properties": {
+        "id": "TG017",
+        "name": "Южно-Тургайский крест",
+        "type": "крест",
+        "source_name": "South Torgai Cross",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 211,
+        "size_basis": "Габариты 211 × 145 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "75–436",
+        "verification": "Esri World Imagery. Два ряда сходятся у края оврага.",
+        "size_note": "Расхождение координат с [22] около 3 м.",
+        "size_ref": 22,
+        "type_detail": "крест",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Два ряда сходятся у края оврага.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.927347,
+        "original_lat": 48.781618,
+        "shift_m": 32,
+        "form": "Крест",
+        "position_basis": "Пересечение рядов"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.88873,
+          49.049384
+        ]
+      },
+      "properties": {
+        "id": "TG018",
+        "name": "Южно-Тургайское кольцо",
+        "type": "кольцо",
+        "source_name": "South Torgai Ring",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 50,
+        "size_basis": "Габариты 49 × 50 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "30–170",
+        "verification": "Esri World Imagery. Тёмные пятна сливаются с фоном, окружность видна лишь частично.",
+        "size_note": "Расхождение координат с [22] около 2 м.",
+        "size_ref": 22,
+        "type_detail": "кольцо",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": false,
+        "image_review": "неясно",
+        "image_note": "Тёмные пятна сливаются с фоном, окружность видна лишь частично.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.88873,
+        "original_lat": 49.049384,
+        "shift_m": 0,
+        "form": "Кольцо",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.862255,
+          49.512441
+        ]
+      },
+      "properties": {
+        "id": "TG019",
+        "name": "Жарсайский крест",
+        "type": "крест",
+        "source_name": "Zharsai Cross",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 249,
+        "size_basis": "Габариты 249 × 229 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "75–436",
+        "verification": "Esri World Imagery. Севернее дороги видны пересекающиеся ряды светлых пятен.",
+        "size_note": "Расхождение координат с [22] около 3 м.",
+        "size_ref": 22,
+        "type_detail": "крест",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Севернее дороги видны пересекающиеся ряды светлых пятен.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.862255,
+        "original_lat": 49.512441,
+        "shift_m": 0,
+        "form": "Крест",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.88214,
+          49.538127
+        ]
+      },
+      "properties": {
+        "id": "TG020",
+        "name": "Жарсайская линия",
+        "type": "линия",
+        "source_name": "Zharsai Line",
+        "coord_source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "locator": "Table 1",
+        "size_m": 106,
+        "size_basis": "Габариты 106 × 83 м по Самойлову, взята большая величина",
+        "size_source": "https://hedclub.com/ru/article/166",
+        "class_range_m": "32–680",
+        "verification": "Esri World Imagery. Светлые точки тянутся с запада на восток.",
+        "size_note": "Расхождение координат с [22] около 2 м. Габариты требуют проверки по снимку.",
+        "size_ref": 22,
+        "type_detail": "линия",
+        "region": "Казахстан, Тургай",
+        "source": "https://doi.org/10.13140/RG.2.2.23925.19681",
+        "checked": true,
+        "image_review": "видно",
+        "image_note": "Светлые точки тянутся с запада на восток.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "zone_match": null,
+        "original_lon": 65.88214,
+        "original_lat": 49.538127,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.550922222,
+          49.893877778
+        ]
+      },
+      "properties": {
+        "id": "TG021",
+        "name": "Линия Карабидайык",
+        "type": "линия",
+        "source_name": "линия Карабидайык",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-karabidajjyk/",
+        "source": "https://arkona.kz/location/geoglif-liniya-karabidajjyk/",
+        "region": "Казахстан, Тургай",
+        "size_m": 110,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Около тёмных пятен трудно определить концы ряда.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "Около тёмных пятен трудно определить концы ряда.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.550922222,
+        "original_lat": 49.893877778,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.571641667,
+          49.820769444
+        ]
+      },
+      "properties": {
+        "id": "TG022",
+        "name": "Линия Уйрек",
+        "type": "линия",
+        "source_name": "линия Уйрек",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-ujjrek/",
+        "source": "https://arkona.kz/location/geoglif-liniya-ujjrek/",
+        "region": "Казахстан, Тургай",
+        "size_m": 54,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. На полосатом фоне трудно отличить насыпи от растительности.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "На полосатом фоне трудно отличить насыпи от растительности.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.571641667,
+        "original_lat": 49.820769444,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.592163889,
+          50.236288889
+        ]
+      },
+      "properties": {
+        "id": "TG023",
+        "name": "Линия Тастемир",
+        "type": "линия",
+        "source_name": "линия Тастемир",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-tastemir/",
+        "source": "https://arkona.kz/location/geoglif-liniya-tastemir/",
+        "region": "Казахстан, Тургай",
+        "size_m": 66,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Видны отдельные светлые точки, границы ряда неясны.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "Видны отдельные светлые точки, границы ряда неясны.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.592163889,
+        "original_lat": 50.236288889,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.519836111,
+          50.178791667
+        ]
+      },
+      "properties": {
+        "id": "TG024",
+        "name": "Линия Когалы",
+        "type": "линия",
+        "source_name": "линия Когалы",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-kogaly/",
+        "source": "https://arkona.kz/location/geoglif-liniya-kogaly/",
+        "region": "Казахстан, Тургай",
+        "size_m": 65,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. У дороги густая растительность, ряд насыпей не выделяется.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "У дороги густая растительность, ряд насыпей не выделяется.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.519836111,
+        "original_lat": 50.178791667,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.53658,
+          49.794193
+        ]
+      },
+      "properties": {
+        "id": "TG025",
+        "name": "Линия Азербай",
+        "type": "линия",
+        "source_name": "линия Азербай",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-azerbajj/",
+        "source": "https://arkona.kz/location/geoglif-liniya-azerbajj/",
+        "region": "Казахстан, Тургай",
+        "size_m": 285,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": true,
+        "verification": "Esri World Imagery. Длинный ряд идёт с юго-запада на северо-восток.",
+        "zone_match": true,
+        "image_review": "видно",
+        "image_note": "Длинный ряд идёт с юго-запада на северо-восток.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.537222222,
+        "original_lat": 49.7944,
+        "shift_m": 52,
+        "form": "Линия",
+        "position_basis": "Середина ряда"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.545716,
+          50.29582
+        ]
+      },
+      "properties": {
+        "id": "TG026",
+        "name": "Крест Жалдама",
+        "type": "крест",
+        "source_name": "крест Жалдама",
+        "coord_source": "https://arkona.kz/location/geoglif-krest-zhaldama/",
+        "source": "https://arkona.kz/location/geoglif-krest-zhaldama/",
+        "region": "Казахстан, Тургай",
+        "size_m": 105,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "крест",
+        "checked": true,
+        "verification": "Esri World Imagery. Короткий поперечный ряд пересекает более длинный.",
+        "zone_match": true,
+        "image_review": "видно",
+        "image_note": "Короткий поперечный ряд пересекает более длинный.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.546241667,
+        "original_lat": 50.296072222,
+        "shift_m": 47,
+        "form": "Крест",
+        "position_basis": "Пересечение рядов"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.553233333,
+          49.642561111
+        ]
+      },
+      "properties": {
+        "id": "TG027",
+        "name": "Линия Жолоба",
+        "type": "линия",
+        "source_name": "линия Жолоба",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-zholoba/",
+        "source": "https://arkona.kz/location/geoglif-liniya-zholoba/",
+        "region": "Казахстан, Тургай",
+        "size_m": 48,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Светлые пятна сливаются с растительностью на поле.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "Светлые пятна сливаются с растительностью на поле.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.553233333,
+        "original_lat": 49.642561111,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.396056,
+          50.216985
+        ]
+      },
+      "properties": {
+        "id": "TG028",
+        "name": "Линия Караоба",
+        "type": "линия",
+        "source_name": "линия Караоба",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-karaoba/",
+        "source": "https://arkona.kz/location/geoglif-liniya-karaoba/",
+        "region": "Казахстан, Тургай",
+        "size_m": 115,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": true,
+        "verification": "Esri World Imagery. С запада на восток тянется ряд, у восточного конца крупная насыпь.",
+        "zone_match": true,
+        "image_review": "видно",
+        "image_note": "С запада на восток тянется ряд, у восточного конца крупная насыпь.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.396902778,
+        "original_lat": 50.216863889,
+        "shift_m": 62,
+        "form": "Линия",
+        "position_basis": "Середина ряда"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.490463889,
+          50.330047222
+        ]
+      },
+      "properties": {
+        "id": "TG029",
+        "name": "Линия Жалдама",
+        "type": "линия",
+        "source_name": "линия Жалдама",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-zhaldama/",
+        "source": "https://arkona.kz/location/geoglif-liniya-zhaldama/",
+        "region": "Казахстан, Тургай",
+        "size_m": 85,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Видны несколько округлых объектов, выделить одну линию трудно.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "Видны несколько округлых объектов, выделить одну линию трудно.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.490463889,
+        "original_lat": 50.330047222,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.789455556,
+          50.265813889
+        ]
+      },
+      "properties": {
+        "id": "TG030",
+        "name": "Линия Шоптиколь",
+        "type": "линия",
+        "source_name": "линия Шоптиколь",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-shoptikol/",
+        "source": "https://arkona.kz/location/geoglif-liniya-shoptikol/",
+        "region": "Казахстан, Тургай",
+        "size_m": 90,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": true,
+        "verification": "Esri World Imagery. Небольшой ряд светлых точек идёт на северо-восток.",
+        "zone_match": true,
+        "image_review": "видно",
+        "image_note": "Небольшой ряд светлых точек идёт на северо-восток.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.789455556,
+        "original_lat": 50.265813889,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.219383333,
+          50.082405556
+        ]
+      },
+      "properties": {
+        "id": "TG031",
+        "name": "Линии Косжан",
+        "type": "линия",
+        "source_name": "линии Косжан",
+        "coord_source": "https://arkona.kz/location/geoglif-linii-koszhan/",
+        "source": "https://arkona.kz/location/geoglif-linii-koszhan/",
+        "region": "Казахстан, Тургай",
+        "size_m": 162,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Облака закрывают часть участка.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "Облака закрывают часть участка.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.219383333,
+        "original_lat": 50.082405556,
+        "shift_m": 0,
+        "form": "Несколько линий",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.026883333,
+          49.955047222
+        ]
+      },
+      "properties": {
+        "id": "TG032",
+        "name": "Алакольское кольцо",
+        "type": "кольцо",
+        "source_name": "Алакольское кольцо",
+        "coord_source": "https://arkona.kz/location/geoglif-alakolskoe-kolco/",
+        "source": "https://arkona.kz/location/geoglif-alakolskoe-kolco/",
+        "region": "Казахстан, Тургай",
+        "size_m": 90,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "диаметр",
+        "size_note": "",
+        "type_detail": "кольцо",
+        "checked": false,
+        "verification": "Esri World Imagery. Слабый круговой контур сливается с окружающей местностью.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "Слабый круговой контур сливается с окружающей местностью.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.026883333,
+        "original_lat": 49.955047222,
+        "shift_m": 0,
+        "form": "Кольцо",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          64.947641667,
+          49.944619444
+        ]
+      },
+      "properties": {
+        "id": "TG033",
+        "name": "Алакольские линии",
+        "type": "линия",
+        "source_name": "Алакольские линии",
+        "coord_source": "https://arkona.kz/location/geoglif-alakolskie-linii/",
+        "source": "https://arkona.kz/location/geoglif-alakolskie-linii/",
+        "region": "Казахстан, Тургай",
+        "size_m": 120,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Несколько полос рядом с округлыми насыпями. Центр группы неясен.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "Несколько полос рядом с округлыми насыпями. Центр группы неясен.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 64.947641667,
+        "original_lat": 49.944619444,
+        "shift_m": 0,
+        "form": "Несколько линий",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.215802778,
+          49.662577778
+        ]
+      },
+      "properties": {
+        "id": "TG034",
+        "name": "Линия Аласор",
+        "type": "линия",
+        "source_name": "линия Аласор",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-alasor/",
+        "source": "https://arkona.kz/location/geoglif-liniya-alasor/",
+        "region": "Казахстан, Тургай",
+        "size_m": 67,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Точки растительности скрывают границы ряда.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "Точки растительности скрывают границы ряда.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.215802778,
+        "original_lat": 49.662577778,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.946033333,
+          50.409719444
+        ]
+      },
+      "properties": {
+        "id": "TG035",
+        "name": "Линия Кызылкан",
+        "type": "линия",
+        "source_name": "линия Кызылкан",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-kyzylkan/",
+        "source": "https://arkona.kz/location/geoglif-liniya-kyzylkan/",
+        "region": "Казахстан, Тургай",
+        "size_m": 230,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Полосы обработки почвы мешают выделить цепочку насыпей.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "Полосы обработки почвы мешают выделить цепочку насыпей.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.946033333,
+        "original_lat": 50.409719444,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.73,
+          49.348816667
+        ]
+      },
+      "properties": {
+        "id": "TG036",
+        "name": "Линия Удербай",
+        "type": "линия",
+        "source_name": "линия Удербай",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-uderbajj/",
+        "source": "https://arkona.kz/location/geoglif-liniya-uderbajj/",
+        "region": "Казахстан, Тургай",
+        "size_m": 62,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Склон пересечён бороздами, ряд сливается с рельефом.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "Склон пересечён бороздами, ряд сливается с рельефом.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.73,
+        "original_lat": 49.348816667,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.150675,
+          50.809152778
+        ]
+      },
+      "properties": {
+        "id": "TG037",
+        "name": "Линия Сандыктау",
+        "type": "линия",
+        "source_name": "линия Сандыктау",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-sandyktau/",
+        "source": "https://arkona.kz/location/geoglif-liniya-sandyktau/",
+        "region": "Казахстан, Тургай",
+        "size_m": 90,
+        "size_source": "https://old.adilet.zan.kz/rus/docs/G26N000126A",
+        "size_basis": "наибольшая длина по описанию",
+        "size_note": "",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Следы на поверхности прерывистые, концы ряда не видны.",
+        "zone_match": true,
+        "image_review": "неясно",
+        "image_note": "Следы на поверхности прерывистые, концы ряда не видны.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.150675,
+        "original_lat": 50.809152778,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.877388,
+          49.943359
+        ]
+      },
+      "properties": {
+        "id": "TG038",
+        "name": "Крест Егінді",
+        "type": "крест",
+        "source_name": "крест Егінді",
+        "coord_source": "https://arkona.kz/location/geoglif-krest-egindi/",
+        "source": "https://arkona.kz/location/geoglif-krest-egindi/",
+        "region": "Казахстан, Тургай",
+        "size_m": 215,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "крест",
+        "checked": true,
+        "verification": "Esri World Imagery. Видно пересечение рядов, одно плечо различимо слабо.",
+        "zone_match": null,
+        "image_review": "видно",
+        "image_note": "Видно пересечение рядов, одно плечо различимо слабо.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.877913889,
+        "original_lat": 49.943575,
+        "shift_m": 45,
+        "form": "Крест",
+        "position_basis": "Пересечение рядов"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.903398,
+          50.103194
+        ]
+      },
+      "properties": {
+        "id": "TG039",
+        "name": "Линия Қарабұлақ",
+        "type": "линия",
+        "source_name": "линия Қарабұлақ",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-arab-la/",
+        "source": "https://arkona.kz/location/geoglif-liniya-arab-la/",
+        "region": "Казахстан, Тургай",
+        "size_m": 55,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "линия",
+        "checked": true,
+        "verification": "Esri World Imagery. Короткая цепочка округлых пятен тянется с севера на юг.",
+        "zone_match": null,
+        "image_review": "видно",
+        "image_note": "Короткая цепочка округлых пятен тянется с севера на юг.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 65.903719444,
+        "original_lat": 50.1031,
+        "shift_m": 25,
+        "form": "Линия",
+        "position_basis": "Середина ряда"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.123933333,
+          50.076536111
+        ]
+      },
+      "properties": {
+        "id": "TG040",
+        "name": "Линия Төртқотан",
+        "type": "линия",
+        "source_name": "линия Төртқотан",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-t-rt-otan/",
+        "source": "https://arkona.kz/location/geoglif-liniya-t-rt-otan/",
+        "region": "Казахстан, Тургай",
+        "size_m": 100,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "линия",
+        "checked": true,
+        "verification": "Esri World Imagery. Цепочка поворачивает к востоку у южного конца.",
+        "zone_match": null,
+        "image_review": "видно",
+        "image_note": "Цепочка поворачивает к востоку у южного конца.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 66.123933333,
+        "original_lat": 50.076536111,
+        "shift_m": 0,
+        "form": "Линия с изгибом",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          64.013718,
+          49.720505
+        ]
+      },
+      "properties": {
+        "id": "TG041",
+        "name": "Линия Куат",
+        "type": "линия",
+        "source_name": "линия Куат",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-kuat/",
+        "source": "https://arkona.kz/location/geoglif-liniya-kuat/",
+        "region": "Казахстан, Тургай",
+        "size_m": 135,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "линия",
+        "checked": true,
+        "verification": "Esri World Imagery. Ряд насыпей проходит к северо-востоку от исходной точки.",
+        "zone_match": null,
+        "image_review": "видно",
+        "image_note": "Ряд насыпей проходит к северо-востоку от исходной точки.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 64.013411111,
+        "original_lat": 49.719702778,
+        "shift_m": 92,
+        "form": "Линия",
+        "position_basis": "Середина ряда"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          64.070562,
+          49.021522
+        ]
+      },
+      "properties": {
+        "id": "TG042",
+        "name": "Линия Кызылоба",
+        "type": "линия",
+        "source_name": "линия Кызылоба",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-kyzyloba/",
+        "source": "https://arkona.kz/location/geoglif-liniya-kyzyloba/",
+        "region": "Казахстан, Тургай",
+        "size_m": 115,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "линия",
+        "checked": true,
+        "verification": "Esri World Imagery. На тёмном участке виден ряд к юго-западу от исходной точки.",
+        "zone_match": null,
+        "image_review": "видно",
+        "image_note": "На тёмном участке виден ряд к юго-западу от исходной точки.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 64.071,
+        "original_lat": 49.022277778,
+        "shift_m": 90,
+        "form": "Линия",
+        "position_basis": "Середина ряда"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.270955556,
+          50.578622222
+        ]
+      },
+      "properties": {
+        "id": "TG043",
+        "name": "Линия Мулькольян",
+        "type": "линия",
+        "source_name": "линия Мулькольян",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-mulkolyan/",
+        "source": "https://arkona.kz/location/geoglif-liniya-mulkolyan/",
+        "region": "Казахстан, Тургай",
+        "size_m": 76,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Светлая полоса севернее дороги. Отдельные насыпи не видны.",
+        "zone_match": null,
+        "image_review": "неясно",
+        "image_note": "Светлая полоса севернее дороги. Отдельные насыпи не видны.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 63.270955556,
+        "original_lat": 50.578622222,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.06555,
+          50.440047222
+        ]
+      },
+      "properties": {
+        "id": "TG044",
+        "name": "Линия Тажен",
+        "type": "линия",
+        "source_name": "линия Тажен",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-tazhen/",
+        "source": "https://arkona.kz/location/geoglif-liniya-tazhen/",
+        "region": "Казахстан, Тургай",
+        "size_m": 45,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Короткая светлая полоса направлена на юго-восток. Насыпи неразличимы.",
+        "zone_match": null,
+        "image_review": "неясно",
+        "image_note": "Короткая светлая полоса направлена на юго-восток. Насыпи неразличимы.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 63.06555,
+        "original_lat": 50.440047222,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.011968,
+          50.524003
+        ]
+      },
+      "properties": {
+        "id": "TG045",
+        "name": "Линия Богет",
+        "type": "линия",
+        "source_name": "линия Богет",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-boget/",
+        "source": "https://arkona.kz/location/geoglif-liniya-boget/",
+        "region": "Казахстан, Тургай",
+        "size_m": 115,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "линия",
+        "checked": true,
+        "verification": "Esri World Imagery. Ряд насыпей тянется на юго-запад к оврагу.",
+        "zone_match": null,
+        "image_review": "видно",
+        "image_note": "Ряд насыпей тянется на юго-запад к оврагу.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 63.012288889,
+        "original_lat": 50.524438889,
+        "shift_m": 54,
+        "form": "Линия",
+        "position_basis": "Середина ряда"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.165101,
+          50.829636
+        ]
+      },
+      "properties": {
+        "id": "TG046",
+        "name": "Линия Ащыбутак",
+        "type": "линия",
+        "source_name": "линия Ащыбутак",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-ashhybutak/",
+        "source": "https://arkona.kz/location/geoglif-liniya-ashhybutak/",
+        "region": "Казахстан, Тургай",
+        "size_m": 135,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "линия",
+        "checked": true,
+        "verification": "Esri World Imagery. Светлые точки образуют диагональный ряд к северо-востоку.",
+        "zone_match": null,
+        "image_review": "видно",
+        "image_note": "Светлые точки образуют диагональный ряд к северо-востоку.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 63.164794444,
+        "original_lat": 50.829055556,
+        "shift_m": 68,
+        "form": "Линия",
+        "position_basis": "Середина ряда"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.744777778,
+          50.457683333
+        ]
+      },
+      "properties": {
+        "id": "TG047",
+        "name": "Линия Коктас",
+        "type": "линия",
+        "source_name": "линия Коктас",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-koktas/",
+        "source": "https://arkona.kz/location/geoglif-liniya-koktas/",
+        "region": "Казахстан, Тургай",
+        "size_m": 140,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "линия",
+        "checked": false,
+        "verification": "Esri World Imagery. Вдоль полосы видны светлые пятна, возможно, это дорога.",
+        "zone_match": null,
+        "image_review": "неясно",
+        "image_note": "Вдоль полосы видны светлые пятна, возможно, это дорога.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 62.744777778,
+        "original_lat": 50.457683333,
+        "shift_m": 0,
+        "form": "Линия",
+        "position_basis": "Из источника"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.660741,
+          50.748304
+        ]
+      },
+      "properties": {
+        "id": "TG048",
+        "name": "Линия Ащылы",
+        "type": "линия",
+        "source_name": "линия Ащылы",
+        "coord_source": "https://arkona.kz/location/geoglif-liniya-ashhyly/",
+        "source": "https://arkona.kz/location/geoglif-liniya-ashhyly/",
+        "region": "Казахстан, Тургай",
+        "size_m": 60,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "линия",
+        "checked": true,
+        "verification": "Esri World Imagery. Короткий ряд между оврагами проходит почти с севера на юг.",
+        "zone_match": null,
+        "image_review": "видно",
+        "image_note": "Короткий ряд между оврагами проходит почти с севера на юг.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 62.660580556,
+        "original_lat": 50.748516667,
+        "shift_m": 26,
+        "form": "Линия",
+        "position_basis": "Середина ряда"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.131636,
+          50.327364
+        ]
+      },
+      "properties": {
+        "id": "TG049",
+        "name": "Линия «24 кургана»",
+        "type": "линия",
+        "source_name": "Линия «24 кургана»",
+        "coord_source": "https://silkadv.com/ru/node/11322",
+        "source": "https://silkadv.com/ru/node/11322",
+        "region": "Казахстан, Тургай",
+        "size_m": 350,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "линия",
+        "checked": true,
+        "verification": "Esri World Imagery. Цепочка из 24 курганов идёт с юго-запада на северо-восток.",
+        "zone_match": null,
+        "image_review": "видно",
+        "image_note": "Цепочка из 24 курганов идёт с юго-запада на северо-восток.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 63.1308333,
+        "original_lat": 50.3269444,
+        "shift_m": 74,
+        "form": "Линия из 24 курганов",
+        "position_basis": "Середина ряда"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.716359,
+          50.20837
+        ]
+      },
+      "properties": {
+        "id": "TG050",
+        "name": "Зактама",
+        "type": "линия",
+        "source_name": "Зактама",
+        "coord_source": "https://silkadv.com/ru/node/11328",
+        "source": "https://silkadv.com/ru/node/11328",
+        "region": "Казахстан, Актюбинская область, Зактама",
+        "size_m": 150,
+        "size_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "size_basis": "визуальная оценка видимого участка",
+        "size_note": "Уточнить в UTM, полная длина может отличаться",
+        "type_detail": "линия",
+        "checked": true,
+        "verification": "Esri World Imagery. Ряд из девяти насыпей идёт с северо-запада на юго-восток, западнее крупного круглого объекта.",
+        "zone_match": null,
+        "image_review": "видно",
+        "image_note": "Ряд из девяти насыпей идёт с северо-запада на юго-восток, западнее крупного круглого объекта.",
+        "image_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "original_lon": 62.716111,
+        "original_lat": 50.208333,
+        "shift_m": 18,
+        "form": "Линия из 9 курганов",
+        "position_basis": "Середина ряда"
+      }
+    }
+  ]
+}
